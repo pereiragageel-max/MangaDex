@@ -1,0 +1,2 @@
+# MangaDex
+https://githubusercontent.com
